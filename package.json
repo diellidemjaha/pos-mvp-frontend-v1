@@ -1,0 +1,68 @@
+{
+  "name": "pos-mvp",
+  "version": "1.0.0",
+  "productName": "POS MVP",
+  "private": true,
+   "main": "electron/main.js",
+  "homepage": "./",
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "electron": "electron .",
+    "dev": "concurrently \"npm start\" \"npm run electron\"",
+    "dist": "npm run build && electron-builder"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "jspdf": "^3.0.4",
+    "jspdf-autotable": "^5.0.2",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "react-scripts": "5.0.1"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "electron": "^39.2.7",
+    "electron-builder": "^26.0.12"
+  },
+"build": {
+  "appId": "com.dielli.posmvp",
+  "productName": "POS MVP",
+  "asar": true,
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "build/**/*",
+    "electron/**/*",
+    "package.json"
+  ],
+  "extraMetadata": {
+     "main": "electron/main.js"
+  },
+"win": {
+  "target": "nsis",
+  "icon": "electron/assets/icon.ico",
+   "verifyUpdateCodeSignature": false,
+  "signAndEditExecutable": false
+},
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true
+  }
+},
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

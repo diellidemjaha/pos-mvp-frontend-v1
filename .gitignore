@@ -1,0 +1,31 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Builds
+dist/
+build/
+out/
+release/
+electron-dist/
+app-builds/
+
+# Env
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Electron
+*.exe
+*.dmg
+*.AppImage
+*.snap
+*.zip
+
+# IDE
+.vscode/
+.idea/
